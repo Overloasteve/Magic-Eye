@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190018138756",
+    "project_id": "mist-c9788",
+    "storage_bucket": "mist-c9788.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190018138756:android:145d065ae404459d0c48d1",
+        "android_client_info": {
+          "package_name": "com.overloadsteve.mist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAclMuPOL8e4e3R9nwtrXufez_0xZdTI0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
